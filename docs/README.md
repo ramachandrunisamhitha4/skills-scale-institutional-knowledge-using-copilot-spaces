@@ -23,3 +23,16 @@ The typical workflow followed by the team:
 4. Create a pull request
 5. Review the pull request
 6. Merge into the main branch
+
+## Project Roles
+
+The following roles are involved in the OctoAcme project management process:
+
+| Role | Responsibility |
+|------|----------------|
+| Project Manager | Oversees the project planning, execution, and delivery |
+| Product Owner | Defines requirements and priorities |
+| Developer | Implements features and fixes issues |
+| QA Engineer | Tests the application and ensures quality |
+| Stakeholder | Provides business requirements and feedback |
+| Release Manager | Manages releases and deployments |

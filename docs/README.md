@@ -26,13 +26,10 @@ The typical workflow followed by the team:
 
 ## Project Roles
 
-The following roles are involved in the OctoAcme project management process:
+The following roles are involved in the OctoAcme project:
 
-| Role | Responsibility |
-|------|----------------|
-| Project Manager | Oversees the project planning, execution, and delivery |
-| Product Owner | Defines requirements and priorities |
-| Developer | Implements features and fixes issues |
-| QA Engineer | Tests the application and ensures quality |
-| Stakeholder | Provides business requirements and feedback |
-| Release Manager | Manages releases and deployments |
+- Project Sponsor
+- Project Manager
+- Product Owner
+- Development Team
+- Stakeholders

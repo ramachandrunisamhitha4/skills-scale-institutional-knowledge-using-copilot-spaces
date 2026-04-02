@@ -79,3 +79,21 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 - Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
 - Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.
 
+## Additional Personas
+
+### QA Lead
+Responsible for quality strategy, test planning, and release quality approval.
+Works closely with developers and product owners.
+
+### UX/UI Designer
+Responsible for user experience design, wireframes, and usability improvements.
+Collaborates with product owner and development team.
+
+### DevOps Engineer
+Responsible for CI/CD pipelines, infrastructure, deployments, and monitoring.
+Works with development team and release manager.
+
+### Security Champion
+Responsible for security reviews, vulnerability assessments, and compliance checks.
+Works across all teams to ensure security best practices.
+
